@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flores Del Alma</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&amp;display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Cormorant Garamond', serif; }
+    html, body { height: 100%; margin: 0; overflow: hidden; }
+    .page { display: none; height: 100%; overflow-y: auto; }
+    .page.active { display: flex; }
+    .flower-btn { cursor: pointer; transition: transform 0.3s ease; }
+    .flower-btn:hover { transform: scale(1.1); }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    .fade-in { animation: fadeIn 0.8s ease forwards; }
+    @keyframes sway { 0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+    .sway { animation: sway 3s ease-in-out infinite; }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js" type="text/javascript"></script>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/element_sdk.js" type="text/javascript"></script>
+ <script src="/_sdk/telemetry_sdk.js"></script></head>
+ <body class="h-full w-full">
+  <!-- Page 1: Portada -->
+  <div id="page1" class="page active flex-col items-center justify-center h-full w-full" style="background: linear-gradient(160deg, #faf9f6 0%, #f0ede8 100%);">
+   <div class="fade-in text-center px-6">
+    <p id="main-title" class="text-2xl md:text-3xl text-gray-700 leading-relaxed tracking-wide italic mb-16" style="max-width: 320px; margin-left: auto; margin-right: auto;">Elegí la flor que tu alma necesite hoy</p>
+    <div class="flex items-end justify-center gap-8 mt-8">
+     <!-- Violet flower -->
+     <div class="flower-btn sway" onclick="showPage('page2')" style="animation-delay: 0s;">
+      <svg width="60" height="100" viewbox="0 0 60 100">
+       <line x1="30" y1="50" x2="30" y2="100" stroke="#4a7c59" stroke-width="2.5" /> <ellipse cx="22" cy="30" rx="10" ry="14" fill="#8b5cf6" opacity="0.9" transform="rotate(-20 22 30)" /> <ellipse cx="38" cy="30" rx="10" ry="14" fill="#7c3aed" opacity="0.9" transform="rotate(20 38 30)" /> <ellipse cx="30" cy="22" rx="10" ry="14" fill="#a78bfa" opacity="0.85" /> <ellipse cx="24" cy="40" rx="9" ry="12" fill="#6d28d9" opacity="0.8" transform="rotate(-10 24 40)" /> <ellipse cx="36" cy="40" rx="9" ry="12" fill="#7c3aed" opacity="0.8" transform="rotate(10 36 40)" /> <circle cx="30" cy="33" r="5" fill="#fbbf24" />
+      </svg>
+     </div><!-- White flower -->
+     <div class="flower-btn sway" onclick="showPage('page3')" style="animation-delay: 0.5s;">
+      <svg width="60" height="110" viewbox="0 0 60 110">
+       <line x1="30" y1="55" x2="30" y2="110" stroke="#4a7c59" stroke-width="2.5" /> <ellipse cx="30" cy="20" rx="9" ry="16" fill="#fefefe" stroke="#e5e5e5" stroke-width="0.5" /> <ellipse cx="18" cy="32" rx="9" ry="15" fill="#ffffff" stroke="#e5e5e5" stroke-width="0.5" transform="rotate(-30 18 32)" /> <ellipse cx="42" cy="32" rx="9" ry="15" fill="#f9f9f9" stroke="#e5e5e5" stroke-width="0.5" transform="rotate(30 42 32)" /> <ellipse cx="22" cy="46" rx="8" ry="13" fill="#ffffff" stroke="#e5e5e5" stroke-width="0.5" transform="rotate(-15 22 46)" /> <ellipse cx="38" cy="46" rx="8" ry="13" fill="#fefefe" stroke="#e5e5e5" stroke-width="0.5" transform="rotate(15 38 46)" /> <circle cx="30" cy="36" r="6" fill="#fde68a" />
+      </svg>
+     </div><!-- Yellow flower -->
+     <div class="flower-btn sway" onclick="showPage('page4')" style="animation-delay: 1s;">
+      <svg width="60" height="95" viewbox="0 0 60 95">
+       <line x1="30" y1="48" x2="30" y2="95" stroke="#4a7c59" stroke-width="2.5" /> <ellipse cx="30" cy="18" rx="8" ry="14" fill="#fbbf24" /> <ellipse cx="19" cy="26" rx="8" ry="13" fill="#f59e0b" transform="rotate(-35 19 26)" /> <ellipse cx="41" cy="26" rx="8" ry="13" fill="#fcd34d" transform="rotate(35 41 26)" /> <ellipse cx="20" cy="40" rx="7" ry="12" fill="#fbbf24" transform="rotate(-15 20 40)" /> <ellipse cx="40" cy="40" rx="7" ry="12" fill="#f59e0b" transform="rotate(15 40 40)" /> <circle cx="30" cy="32" r="7" fill="#92400e" />
+      </svg>
+     </div>
+    </div>
+   </div>
+  </div><!-- Page 2: Violeta -->
+  <div id="page2" class="page flex-col items-center justify-center h-full w-full" style="background: linear-gradient(180deg, #4c1d95 0%, #7c3aed 50%, #a78bfa 100%);">
+   <div class="fade-in text-center px-8" style="max-width: 380px;">
+    <svg width="50" height="50" viewbox="0 0 50 50" class="mx-auto mb-6 opacity-80">
+     <ellipse cx="20" cy="22" rx="8" ry="12" fill="#e9d5ff" opacity="0.7" transform="rotate(-20 20 22)" /> <ellipse cx="30" cy="22" rx="8" ry="12" fill="#f3e8ff" opacity="0.7" transform="rotate(20 30 22)" /> <ellipse cx="25" cy="16" rx="7" ry="11" fill="#ede9fe" opacity="0.6" /> <circle cx="25" cy="22" r="4" fill="#fbbf24" opacity="0.8" />
+    </svg>
+    <h2 id="violet-title" class="text-3xl font-light text-white mb-6 tracking-wide">Sanar es un acto de valentía</h2>
+    <p id="violet-text" class="text-lg text-purple-100 leading-relaxed font-light italic">"No necesitás ser fuerte todo el tiempo. A veces, la mayor fortaleza está en permitirte sentir, soltar y comenzar de nuevo. Tu alma sabe el camino, confía en ella."</p><button onclick="showPage('page1')" class="mt-12 text-purple-200 text-sm tracking-widest uppercase hover:text-white transition-colors">← Volver</button>
+   </div>
+  </div><!-- Page 3: Blanca -->
+  <div id="page3" class="page flex-col items-center justify-center h-full w-full" style="background: linear-gradient(180deg, #ffffff 0%, #f5f5f4 50%, #e7e5e4 100%);">
+   <div class="fade-in text-center px-8" style="max-width: 380px;">
+    <svg width="50" height="50" viewbox="0 0 50 50" class="mx-auto mb-6 opacity-60">
+     <ellipse cx="25" cy="14" rx="7" ry="12" fill="#d6d3d1" opacity="0.4" /> <ellipse cx="16" cy="24" rx="7" ry="11" fill="#e7e5e4" opacity="0.5" transform="rotate(-25 16 24)" /> <ellipse cx="34" cy="24" rx="7" ry="11" fill="#d6d3d1" opacity="0.4" transform="rotate(25 34 24)" /> <circle cx="25" cy="22" r="4" fill="#fde68a" opacity="0.7" />
+    </svg>
+    <h2 id="white-title" class="text-3xl font-light text-gray-700 mb-6 tracking-wide">La paz comienza en vos</h2>
+    <p id="white-text" class="text-lg text-gray-500 leading-relaxed font-light italic">"En el silencio encontrás respuestas que el ruido no te deja escuchar. Respirá profundo, soltá lo que no te pertenece, y hacé espacio para lo que realmente importa."</p><button onclick="showPage('page1')" class="mt-12 text-gray-400 text-sm tracking-widest uppercase hover:text-gray-700 transition-colors">← Volver</button>
+   </div>
+  </div><!-- Page 4: Amarilla -->
+  <div id="page4" class="page flex-col items-center justify-center h-full w-full" style="background: linear-gradient(180deg, #f59e0b 0%, #fbbf24 50%, #fde68a 100%);">
+   <div class="fade-in text-center px-8" style="max-width: 380px;">
+    <svg width="50" height="50" viewbox="0 0 50 50" class="mx-auto mb-6 opacity-80">
+     <ellipse cx="25" cy="14" rx="7" ry="12" fill="#fffbeb" opacity="0.7" /> <ellipse cx="16" cy="24" rx="7" ry="11" fill="#fef3c7" opacity="0.6" transform="rotate(-25 16 24)" /> <ellipse cx="34" cy="24" rx="7" ry="11" fill="#fffbeb" opacity="0.6" transform="rotate(25 34 24)" /> <circle cx="25" cy="22" r="5" fill="#78350f" opacity="0.7" />
+    </svg>
+    <h2 id="yellow-title" class="text-3xl font-light text-amber-900 mb-6 tracking-wide">Tu luz interior es inagotable</h2>
+    <p id="yellow-text" class="text-lg text-amber-800 leading-relaxed font-light italic">"Incluso en los días grises, tu luz sigue ahí. La resiliencia no es no caer, es levantarte cada vez con más amor propio. Hoy es un buen día para elegirte."</p><button onclick="showPage('page1')" class="mt-12 text-amber-700 text-sm tracking-widest uppercase hover:text-amber-900 transition-colors">← Volver</button>
+   </div>
+  </div>
+  <script>
+    function showPage(id) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      const page = document.getElementById(id);
+      page.classList.add('active');
+      const inner = page.querySelector('.fade-in');
+      if (inner) { inner.style.animation = 'none'; inner.offsetHeight; inner.style.animation = ''; }
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a0593ce6aff8a660',t:'MTc4MDQzMjQ1Ng=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
